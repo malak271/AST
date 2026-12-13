@@ -13,15 +13,6 @@ This repository contains the **Flutter mobile application**, which I designed an
 
 ---
 
-## Screenshots
-
-<!-- Add 3–5 screenshots to a /screenshots folder and update the names below -->
-| Capture | Results | Review & correct | Report |
-|---|---|---|---|
-| ![](screenshots/capture.png) | ![](screenshots/results.png) | ![](screenshots/verify.png) | ![](screenshots/report.png) |
-
----
-
 ## Features
 
 - **Guided capture**: take a photo of the plate with in-app instructions, or pick one from the gallery, then crop it.
